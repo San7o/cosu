@@ -15,8 +15,8 @@
 #define MICRO_APP_MAIN
 #include <micro-engine/micro-app.h>
 
-#define RGFW_PLATFORM_IMPLEMENTATION
-#include <micro-engine/platforms/rgfw_platform.h>
+#define RGFW_EXTENDED_PLATFORM_IMPLEMENTATION
+#include "rgfw-extended-platform.h"
 
 // Screen size
 #define WINDOW_WIDTH 300
